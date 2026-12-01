@@ -1,0 +1,14 @@
+{
+  "name": "adamant-testing-repo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A tiny shopping-cart fixture for Adamant CI repair tests",
+  "scripts": {
+    "test": "node --test",
+    "build": "node --check src/cart.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
