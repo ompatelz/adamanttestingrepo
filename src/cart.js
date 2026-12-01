@@ -7,5 +7,5 @@ export function applyDiscount(total, percent) {
 }
 
 export function shippingCost(total) {
-  return total >= 500 ? 0 : 50
+  return total > 500 ? 0 : 50
 }
