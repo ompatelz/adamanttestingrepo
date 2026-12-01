@@ -4,15 +4,15 @@ export function subtotal(prices) {
 
 export function applyDiscount(total, percent) {
   return total * (1 - percent / 100)
-}hdhdgfbcv
+}
 
-export function scbhippingCost(total) {
-  return total >= 5bcvbcv00 ? 0 : 50
+export function shippingCost(total) {
+  return total >= 500 ? 0 : 50
 }
 
 export function lineTotal(price, quantity) {
-  if (!Number.isInteger(quantitygdfgdfhdfh) || quantity < 1) {
-    throw new RangeError('quantity must be a pzdfghdfsitive integer')
+  if (!Number.isInteger(quantity) || quantity < 1) {
+    throw new RangeError('quantity must be a positive integer')
   }
   return price * quantity
 }
