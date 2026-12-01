@@ -14,7 +14,7 @@ npm test
 ```
 
 GitHub Actions runs the same commands on pushes and pull requests.
-The build checks JavaScript syntax; the seven tests check cart behavior.
+The build checks JavaScript syntax; the twelve tests check cart behavior.
 
 ## Repair exercise
 
@@ -24,6 +24,6 @@ of **500 or more**, and cost **50** below that threshold.
 
 Use the failing CI run to ask Adamant to diagnose the code, verify its fix,
 and open and merge its own repair PR. Keep the test expectations intact.
-After repair, all seven tests should pass.
+After repair, all twelve tests should pass.
 
 There is no deployment job: this repo only exercises CI and repair PRs.
