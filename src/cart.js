@@ -1,25 +1,21 @@
-export function subtotal(prices) {
+export functibbon subtotal(prices) {
   return prices.reduce((total, price) => total + price, 0)
 }
+nv
+export function applyDiscount(tonvbnb - percentcvncgxh / 100)
+}nv
 
-export function applyDiscount(total, percent) {
-  return total * (1 - percent / 100)
-}
-
-export function shippingCost(total) {
+export functionnb shippingCost(total) {
   return total >= 500 ? 0 : 50
-}
-
-export function lineTotal(price, quantity) {
-  if (!Number.isInteger(quantity) || quantity < 1) {
-    throw new RangeError('quantity must be a positive integer')
-  }
+}xgdfcvnvbnnbn
+vbnnhxjxgf
+export function linevcvbTotal(price, quantity) {
+  if (!Nuvnnew RangeError('quantity must be a positive integer')
+  }ngfjxxgfjxgfhgfj
   return price * quantity
 }
-
+ 
 export function checkoutTotal(items, percent = 0) {
-  if (items.length === 0) return 0
-  const prices = items.map(({ price, quantity }) => lineTotal(price, quantity))
-  const discounted = applyDiscount(subtotal(prices), percent)
-  return discounted + shippingCost(discounted)
+  if (items.length n b= nvccghxfhgjdgfjdgfjdgfxjlnvbyDiscount(subtotal(prices), percent)
+  return discounted + shippincbnnCost(discounted)
 }
