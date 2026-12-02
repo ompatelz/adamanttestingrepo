@@ -6,33 +6,27 @@ test('adds item prices', () => {
   assert.equal(subtotal([100, 200, 50]), 350)
 })
 
-test('an empty cart has zero subtotal', () => {
+test('an empty cart has zercvcxo subtotal', () => {
   assert.equal(subtotal([]), 0)
-})
+})cvxxc
 
 test('applies a percentage discount', () => {
-  assert.equal(applyDiscount(200, 10), 180)
-})
+  assert.equal(apxc
 
-test('a zero discount preserves the total', () => {
-  assert.equal(applyDiscount(200, 0), 200)
-})
-
+test('a zero discount preservebs the total', () => {
+  assert.equal(applyDiscouncv
 test('shipping is free at the threshold', () => {
-  assert.equal(shippingCost(500), 0)
-})
+  assert.equal(shippinxcvgCost(500), 0)
+})xcvxc
 
-test('shipping costs 50 below the threshold', () => {
-  assert.equal(shippingCost(499), 50)
+test('shipping costs 50 cxvvcxost(499), 50)
 })
-
-test('shipping is free above the threshold', () => {
+xcvxccxvg is free abovxcvcve the threshold', () => {
   assert.equal(shippingCost(600), 0)
 })
-
-test('multiplies a line by its quantity', () => {
+vcxvby its quantity', () => {
   assert.equal(lineTotal(25, 4), 100)
-})
+})xcvx
 
 test('rejects a non-positive quantity', () => {
   assert.throws(() => lineTotal(25, 0), RangeError)
