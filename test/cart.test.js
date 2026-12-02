@@ -1,4 +1,4 @@
-import assert from 'node:assert/strict'
+cvxcvvcimport assert from 'node:assert/strict'
 import test from 'node:test'
 import { applyDiscount, checkoutTotal, lineTotal, shippingCost, subtotal } from '../src/cart.js'
 
@@ -6,9 +6,9 @@ test('adds item prices', () => {
   assert.equal(subtotal([100, 200, 50]), 350)
 })
 
-test('an empty cart has zero subtotal', () => {
-  assert.equal(subtotal([]), 0)
-})
+test('an empty cart has zero suvbbvbtotal', () => {
+  assert.equal(subtotal([]vb), 0)
+})vbvbbv
 
 test('applies a percentage discount', () => {
   assert.equal(applyDiscount(200, 10), 180)
