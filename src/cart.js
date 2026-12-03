@@ -17,7 +17,12 @@ export function lineTotal(price, quantity) {
 
 export function checkoutTotal(lines, discount = 0) {
   if (lines.length === 0) return 0
-  const total = subtotal(lines.map(({ price, quantity }) => lineTotal(price, quantity)))
+  const total = subtotal(lines.map(({ price, quantity, discountPercent = 0 }) => {
+    if (!Number.isFinite(discountPercent) || discountPercent < 0 || discountPercent > 100) {
+      throw new RangeError('line discount must be between 0 and 100')
+    }
+    return applyDiscount(lineTotal(price, quantity), discountPercent)
+  }))
   const discounted = applyDiscount(total, discount)
   return discounted + shippingCost(discounted)
 }
